@@ -13,6 +13,7 @@ import Contact from "./pages/Contact";
 
 function App() {
   const [collapsed, setCollapsed] = useState(false);
+  console.log(collapsed)
   const [booked, setBooked] = useState(false);
   const navigate=useNavigate();
   function handleBokking(){
