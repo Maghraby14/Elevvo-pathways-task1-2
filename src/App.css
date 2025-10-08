@@ -1,0 +1,18 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  background-image: url('./assets/resturant.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;           /* avoid tiling that shows seams */
+  background-attachment: fixed;           /* keeps background in place while scrolling */
+}
+
+/* if you still need repeat-y version (tile vertically),
+   make sure the image is tileable or long enough to cover content */
